@@ -259,9 +259,8 @@ Acceptance Test:
 Interface overview (built with Adobe XD) : [link](https://xd.adobe.com/view/961801a1-596e-409d-47d6-33bfd19d5f40-e029/?fullscreen) 
 
 #### Information & Interactions for major views
+![interactions](https://user-images.githubusercontent.com/13305988/66252494-437f3980-e797-11e9-86fa-e0c07fd6e4be.png)
 
 
 #### User Flows for major Tasks
-
-
-
+![flows](https://user-images.githubusercontent.com/13305988/66252489-40844900-e797-11e9-8ca6-d7bed8b4ff2f.png)
