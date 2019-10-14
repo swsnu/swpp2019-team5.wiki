@@ -1,5 +1,5 @@
 # Sprint 1 - Project Requirement and Specification 
-## WearHouse : 김태원, 김해수, 정소영, 주성연
+## WearHouse : 곽태원, 김해수, 정소영, 주성연
 
 ### Document Revision History
 Rev 1.0 2019-10-05 -  initial version
