@@ -31,8 +31,8 @@ Rev 0.1 2019-10-19 - Working version
 ||/item/:item_id/outfit|Get outfits that contain the selected item|X|X|X|
 ||/item/:item_id/tag|Get tag list of selected item|Create new tag for selected item|X|X|
 ||/item/:item_id/:tag_id|X|X|Edit selected tag in relation to the selected item|Delete selected tag from selected item|
-|Tag|/tag/:tag_id||||
-||/tag/:tag_id/item||||
+|Tag|/tag/:tag_id|Get detail of selected tag|X|Edit selected tag|Delete selected tag|
+||/tag/:tag_id/item|Get items that contain the selected tag|X|X|X|
 
 ## Planning
 
