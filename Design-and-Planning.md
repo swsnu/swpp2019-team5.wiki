@@ -114,4 +114,4 @@ API functionalities will be tested through the same frameworks (Jest, Enzyme, Py
 We will use Travis CI for integration testing.
 
 ### Deployment
-
+We will use Microsoft Azure for deployment.
