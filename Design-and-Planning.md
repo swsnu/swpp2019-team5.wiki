@@ -26,6 +26,9 @@ Tag : name is the specific description for each tag. For example, white, black, 
 
 #### E-R Diagram
 <img width="734" alt="ER-diagram" src="https://user-images.githubusercontent.com/44546247/67138456-5822fd80-f27e-11e9-9d3c-eb420938392f.png">
+Rectangles represent entity set and diamonds represent relationship set.
+Double lines represent total participation (eg. An outfit entity cannot exist unless it is related to a user entity, but not vice versa.). 
+Numbers next to line indicate mapping cardinality and underlined attributes indicate primary key. 
 
 #### Model Relations
 
