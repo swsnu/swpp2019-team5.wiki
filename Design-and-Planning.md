@@ -34,10 +34,13 @@ Tag : 'name' is the specific descriptor for each tag. (white, black, stripes etc
 
 ![view](https://user-images.githubusercontent.com/33143827/67139988-fd46d180-f290-11e9-85d6-81ee6da8331f.png)
 
-#### Component Structure
+#### Component List
 
 ![Components-Page-2 (1)](https://user-images.githubusercontent.com/13305988/67139986-f5872d00-f290-11e9-96b9-9ee16ac4dd96.png)
+#### Component Structure
 ![Components-Page-3](https://user-images.githubusercontent.com/13305988/67139987-f8821d80-f290-11e9-860e-28690d27a52a.png)
+(Dotted lines refer to subcomponent relationships and Solid lines refer to Redirect/link relationships)
+(the Logout container is loaded on all containers except Main, Login and Signup)
 
 ### Services
 
