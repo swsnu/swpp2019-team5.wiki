@@ -119,9 +119,9 @@ Tag : 'name' is the specific descriptor for each tag. (white, black, stripes etc
 ||Make API call for component classification|High|2|3|정소영|
 ||Map DeepFashion classes to our classification system|Mid|1|3|정소영|
 ||Outfit tagging interface|High|4|3|김해수|
-||Upload item to database|Mid|2|3|김해수|
-||Log satisfaction data|Low|2|3|김해수|
-|Calendar|Component interface design|Low|1|5|정소영|
+||Upload item to database|Mid|2|3|주성연|
+||Log satisfaction data|Low|2|3|주성연|
+|Calendar|Component interface design|Low|3|5|정소영|
 ||Route to detail component|Low|1|5|정소영|
 |Search|Component interface design|Low|4|3|김해수|
 ||Autocomplete search query|High|4|3|곽태원, 정소영|
