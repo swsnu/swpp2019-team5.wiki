@@ -109,28 +109,28 @@ Tag : 'name' is the specific descriptor for each tag. (white, black, stripes etc
 ### Implementation Plan
 |Page|Tasks|Priority|Time(days)|Sprint|Assignees|
 |--|--|--|--|--|--|
-|Log in|Log in user|Low|1|5||
-||Implement social login API|Low|2|5||
-|Log out|Log out user|Low|1|5|
-|Sign in|Create new user|Low|1|5|
+|Log in|Log in user|Low|1|5|곽태원, 김해수|
+||Implement social login API|Low|2|5|곽태원|
+|Log out|Log out user|Low|1|5|곽태원, 김해수|
+|Sign in|Create new user|Low|1|5|곽태원, 김해수|
 |Browse|Load outfits from database|Mid|1|3|주성연|
 ||Route to other components|Low|1|3|주성연|
-|Upload|Photo upload from filesystem|Mid|1|3|
+|Upload|Photo upload from filesystem|Mid|1|3|정소영|
 ||Make API call for component classification|High|2|3|정소영|
-||Map DeepFashion classes to our classification system|Mid|1|3|
-||Outfit tagging interface|High|4|3|
-||Upload item to database|Mid|2|3|
-||Log satisfaction data|Low|2|3|
-|Calendar|Component interface design|Low|1|5|
-||Route to detail component|Low|1|5|
+||Map DeepFashion classes to our classification system|Mid|1|3|정소영|
+||Outfit tagging interface|High|4|3|김해수|
+||Upload item to database|Mid|2|3|김해수|
+||Log satisfaction data|Low|2|3|김해수|
+|Calendar|Component interface design|Low|1|5|정소영|
+||Route to detail component|Low|1|5|정소영|
 |Search|Component interface design|Low|4|3|김해수|
-||Autocomplete search query|High|4|3|곽태원|
-||Search item by tag/outfit by item|Very High|3|3|곽태원|
-|Outfit detail|Load information from database|Mid|1|4|
-||Component interface design|Low|4|4|
-|Outfit edit|Edit mode interface (same with tagging interface)|Low|1|4|
-||Edit item/tag for all outfits|Mid|3|4|
-||Edit item/tag only for current outfit|Mid|3|4|
+||Autocomplete search query|High|4|3|곽태원, 정소영|
+||Search item by tag/outfit by item|Very High|3|3,4|곽태원|
+|Outfit detail|Load information from database|Mid|1|4|주성연|
+||Component interface design|Low|4|4|주성연|
+|Outfit edit|Edit mode interface (same with tagging interface)|Low|1|4|김해수|
+||Edit item/tag for all outfits|Mid|3|4|김해수, 곽태원|
+||Edit item/tag only for current outfit|Mid|3|4|김해수, 곽태원|
 
 ### Testing Plan
 #### Unit Testing
