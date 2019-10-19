@@ -34,33 +34,29 @@ Tag : name is the specific description for each tag. For example, white, black, 
 
 #### Component
 
+![Components-Page-2](https://user-images.githubusercontent.com/13305988/67139602-0766d100-f28d-11e9-802d-691e98ca54c6.png)
+
 ### Services
 
 #### State
 
 * LoginReducer
   + userState
-    + isLoggined
+    + isLoggedIn
     + userId
 * OutfitReducer
-  + outfits
-    + all outfits in database
+  + outfits: Array of all outfits in database
   + selectedOutfit
-    + image url
-    + satisfaction data
+    + imageUrl
+    + satisfactionData
     + items
 * ItemReducer
-  + items
-    + all items in database
-  + selectedOutfitItems
-    + items that specific outfit contains
-    + tags that each item has
-  + singleItem
-    + all tags that specific item contains
+  + items: all items in database
+  + selectedOutfitItems: Array of items in selected outfit 
+  + selectedItem
 * TagReducer
-  + tags
-    + all tags in database
-  + specificTagState
+  + tags: all tags in database
+  + selectedTag
 
 #### Actions
 
