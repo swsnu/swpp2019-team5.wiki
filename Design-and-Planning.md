@@ -32,6 +32,8 @@ Item: 'outfits' contains many-to-many relation table connecting Item and Outfit 
 Tag : 'name' is the specific descriptor for each tag. (white, black, stripes etc.) ‘items’ contains many-to-many relation table connecting Tag and Item instance.
 ### View
 
+![view](https://user-images.githubusercontent.com/33143827/67139988-fd46d180-f290-11e9-85d6-81ee6da8331f.png)
+
 #### Component Structure
 
 ![Components-Page-2 (1)](https://user-images.githubusercontent.com/13305988/67139986-f5872d00-f290-11e9-96b9-9ee16ac4dd96.png)
