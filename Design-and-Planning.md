@@ -109,21 +109,21 @@ Tag : 'name' is the specific descriptor for each tag. (white, black, stripes etc
 ### Implementation Plan
 |Page|Tasks|Priority|Time(days)|Sprint|Assignees|
 |--|--|--|--|--|--|
-|Log in|Log in user|Low|1||
-||Implement social login API|Low|2||
-|Log out|Log out user|Low|||
-|Sign in|Create new user|Low|||
-|Browse|Load outfits from database|Mid|||
-||Route to other components|Low|||
-|Upload|Photo upload from filesystem|Mid|||
-||Make API call for component classification|High|||
-||Map DeepFashion classes to our classification system|Mid|||
-||Outfit tagging interface|High|||
-||Upload item to database|Mid|||
-||Log satisfaction data|Low|||
-|Search|Component interface design|Low|||
-||Autocomplete search query|High|||
-||Search item by tag/outfit by item|Very High|||
+|Log in|Log in user|Low|1|4||
+||Implement social login API|Low|2|4||
+|Log out|Log out user|Low|1|4|
+|Sign in|Create new user|Low|1|4|
+|Browse|Load outfits from database|Mid||3|
+||Route to other components|Low||3|
+|Upload|Photo upload from filesystem|Mid||3|
+||Make API call for component classification|High||3|
+||Map DeepFashion classes to our classification system|Mid||3|
+||Outfit tagging interface|High||3|
+||Upload item to database|Mid||3|
+||Log satisfaction data|Low||3|
+|Search|Component interface design|Low||3|
+||Autocomplete search query|High||3|
+||Search item by tag/outfit by item|Very High||3|
 |Outfit detail|Load information from database|Mid|||
 ||Component interface design|Low|||
 |Outfit edit|Edit mode interface (same with tagging interface)|Low|||
