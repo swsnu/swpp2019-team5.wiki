@@ -1,6 +1,6 @@
 ## Document Revision History
 
-Rev 0.1 2019-10-19 - Working Version
+Rev 1.0 2019-10-19 - Initial submission
 
 ## System Architecture
 
