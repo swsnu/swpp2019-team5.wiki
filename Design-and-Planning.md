@@ -16,9 +16,11 @@ Rev 0.1 2019-10-19 - Working version
 
 #### Component
 
-#### Actions
-
 ### Services
+
+#### State
+
+#### Actions
 
 ### API
 
@@ -41,18 +43,35 @@ Rev 0.1 2019-10-19 - Working version
 ## Planning
 
 ### Implementation Plan
-|Page|Feature|Time(days)|Sprint|Assignees|
-|--|--|--|--|--|
-|Log in|||||
-|Log out|||||
-||||||
-||||||
-||||||
+|Features|Tasks|Priority|Time(days)|Sprint|Assignees|
+|--|--|--|--|--|--|
+|Log in|Log in user||||
+||Implement social login API||||
+|Log out|Log out user||||
+|Sign in|Create new user||||
+|Browse|Load outfits from database||||
+||Route to other components||||
+|Upload|Photo upload from filesystem||||
+||Make API call for component classification||||
+||Map DeepFashion classes to our classification system||||
+||Outfit tagging interface||||
+||Upload item to database||||
+|Search|Component interface design||||
+||Autocomplete search query||||
+||Search item by tag/outfit by item||||
+|Outfit detail|Load information from database||||
+||Component interface design||||
+|Outfit edit|Edit mode interface (same with tagging interface)||||
+||Edit item/tag for all outfits||||
+||Edit item/tag only for current outfit||||
 
 ### Testing Plan
-* Unit Testing
-* Functional Test
-* Acceptance & Integration 
+#### Unit Testing
+Front-end (React) unit testing will be conducted through Jest and Enzyme. Back-end (Django) will be tested with the default python unit test module. We aim for code coverage to be >80% in all occasions.
+#### Functional Testing
+API functionalities will be tested through the same frameworks (Jest, Enzyme, Python Unit Test), also utilizing mock data to emulate database behavior
+#### Integration Testing
+We will use Travis CI for integration testing.
 
 ### Deployment
 
