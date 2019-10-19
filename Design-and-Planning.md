@@ -41,9 +41,8 @@ Tag : name is the specific description for each tag. For example, white, black, 
 #### State
 
 * LoginReducer
-  + userState
-    + isLoggedIn
-    + userId
+  + isLoggedIn
+  + userId
 * OutfitReducer
   + outfits: Array of all outfits in database
   + selectedOutfit
