@@ -12,6 +12,7 @@ Rev 0.1 2019-10-19 - Working Version
 ### Database Structure
 
 #### E-R Diagram
+<img width="734" alt="ER-diagram" src="https://user-images.githubusercontent.com/44546247/67138456-5822fd80-f27e-11e9-9d3c-eb420938392f.png">
 
 #### Model Relations
 
