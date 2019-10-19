@@ -4,6 +4,9 @@ Rev 0.1 2019-10-19 - Working Version
 
 ## System Architecture
 
+![System Architecture](https://user-images.githubusercontent.com/13305988/67137666-d928c780-f273-11e9-968c-d350f7f33acd.png)
+
+
 ## Design Details
 
 ### Database Structure
