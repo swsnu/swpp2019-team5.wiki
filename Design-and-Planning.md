@@ -9,6 +9,19 @@ Rev 0.1 2019-10-19 - Working Version
 
 ## Design Details
 
+
+
+Each rectangle is schema, consists of attributes for the model. Underlined attributes indicate primary key. Data type for each field is specified in the bracket. (M2M refers to ManyToMany, FK refers to Foreign Key). ‘user’ field for each model contains logged in user connected by foreign key relation.  Bidirectional arrow means many to many relations. 
+
+
+### **Model column descriptions**
+
+Outfit: ‘items’ contains many to many relation table connecting Item and Outfit instance.  ‘photo’ is a link to the image representing the outfit. ‘date’ is the date when the specific outfit record is created. ‘satisfaction’ is the int type index( 0-5 scale) representing the user’s satisfaction towards the specific outfit (default : null).  
+
+Item: ‘outfits’ contains many to many relation table connecting Item and Outfit instance. ‘tags’ contains many to many relation table connecting Item and Tag instance.
+
+Tag : name is the specific description for each tag. For example, white, black, stripe or etc. ‘items’ contains many to many relation table connecting Tag and Item instance.
+
 ### Database Structure
 
 #### E-R Diagram
