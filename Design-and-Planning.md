@@ -27,14 +27,15 @@ Each rectangle is schema, consists of attributes for the model. Underlined attri
 
 Outfit: ‘items’ contains many to many relation table connecting Item and Outfit instance.  ‘photo’ is a link to the image representing the outfit. ‘date’ is the date when the specific outfit record is created. ‘satisfaction’ is the int type index( 0-5 scale) representing the user’s satisfaction towards the specific outfit (default : null).  
 
-Item: ‘outfits’ contains many to many relation table connecting Item and Outfit instance. ‘tags’ contains many to many relation table connecting Item and Tag instance.
+Item: 'outfits' contains many-to-many relation table connecting Item and Outfit instance. ‘tags’ contains many to many relation table connecting Item and Tag instance.
 
-Tag : name is the specific description for each tag. For example, white, black, stripe or etc. ‘items’ contains many to many relation table connecting Tag and Item instance.
+Tag : 'name' is the specific descriptor for each tag. (white, black, stripes etc.) ‘items’ contains many-to-many relation table connecting Tag and Item instance.
 ### View
 
-#### Component
+#### Component Structure
 
-![Components-Page-2](https://user-images.githubusercontent.com/13305988/67139602-0766d100-f28d-11e9-802d-691e98ca54c6.png)
+![Components-Page-2 (1)](https://user-images.githubusercontent.com/13305988/67139986-f5872d00-f290-11e9-96b9-9ee16ac4dd96.png)
+![Components-Page-3](https://user-images.githubusercontent.com/13305988/67139987-f8821d80-f290-11e9-860e-28690d27a52a.png)
 
 ### Services
 
