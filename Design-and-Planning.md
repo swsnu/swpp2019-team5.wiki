@@ -50,8 +50,8 @@ Rev 0.1 2019-10-19 - Working Version
 
 | Model | API | GET | POST | PUT | DELETE|
 |-------|-----|-----|------|-----|------|
-|**User**|/login|X||X|X|
-||/logout|X||X|X|
+|**User**|/login|X|Log in user|X|X|
+||/logout|X|Log out user|X|X|
 ||/signup|X|Create new user|X|X|
 |**Outfit**|/outfit|Load all outfits of the current user|Create new outfit|X|X|
 ||/outfit/:outfit_id|Get detail of selected outfit|X|Edit selected outfit information|Delete selected outfit|
