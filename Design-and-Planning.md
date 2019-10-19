@@ -1,6 +1,6 @@
 ## Document Revision History
 
-Rev 0.1 2019-10-19 - Working version
+Rev 0.1 2019-10-19 - Working Version
 
 ## System Architecture
 
@@ -43,27 +43,28 @@ Rev 0.1 2019-10-19 - Working version
 ## Planning
 
 ### Implementation Plan
-|Features|Tasks|Priority|Time(days)|Sprint|Assignees|
+|Page|Tasks|Priority|Time(days)|Sprint|Assignees|
 |--|--|--|--|--|--|
-|Log in|Log in user||||
-||Implement social login API||||
-|Log out|Log out user||||
-|Sign in|Create new user||||
-|Browse|Load outfits from database||||
-||Route to other components||||
-|Upload|Photo upload from filesystem||||
-||Make API call for component classification||||
-||Map DeepFashion classes to our classification system||||
-||Outfit tagging interface||||
-||Upload item to database||||
-|Search|Component interface design||||
-||Autocomplete search query||||
-||Search item by tag/outfit by item||||
-|Outfit detail|Load information from database||||
-||Component interface design||||
-|Outfit edit|Edit mode interface (same with tagging interface)||||
-||Edit item/tag for all outfits||||
-||Edit item/tag only for current outfit||||
+|Log in|Log in user|Low|1||
+||Implement social login API|Low|2||
+|Log out|Log out user|Low|||
+|Sign in|Create new user|Low|||
+|Browse|Load outfits from database|Mid|||
+||Route to other components|Low|||
+|Upload|Photo upload from filesystem|Mid|||
+||Make API call for component classification|High|||
+||Map DeepFashion classes to our classification system|Mid|||
+||Outfit tagging interface|High|||
+||Upload item to database|Mid|||
+||Log satisfaction data|Low|||
+|Search|Component interface design|Low|||
+||Autocomplete search query|High|||
+||Search item by tag/outfit by item|Very High|||
+|Outfit detail|Load information from database|Mid|||
+||Component interface design|Low|||
+|Outfit edit|Edit mode interface (same with tagging interface)|Low|||
+||Edit item/tag for all outfits|Mid|||
+||Edit item/tag only for current outfit|Mid|||
 
 ### Testing Plan
 #### Unit Testing
