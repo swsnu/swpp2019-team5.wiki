@@ -113,17 +113,19 @@ Tag : 'name' is the specific descriptor for each tag. (white, black, stripes etc
 ||Implement social login API|Low|2|5||
 |Log out|Log out user|Low|1|5|
 |Sign in|Create new user|Low|1|5|
-|Browse|Load outfits from database|Mid|1|3|
-||Route to other components|Low|1|3|
+|Browse|Load outfits from database|Mid|1|3|주성연|
+||Route to other components|Low|1|3|주성연|
 |Upload|Photo upload from filesystem|Mid|1|3|
-||Make API call for component classification|High|2|3|
+||Make API call for component classification|High|2|3|정소영|
 ||Map DeepFashion classes to our classification system|Mid|1|3|
 ||Outfit tagging interface|High|4|3|
 ||Upload item to database|Mid|2|3|
 ||Log satisfaction data|Low|2|3|
-|Search|Component interface design|Low|4|3|
-||Autocomplete search query|High|4|3|
-||Search item by tag/outfit by item|Very High|3|3|
+|Calendar|Component interface design|Low|1|5|
+||Route to detail component|Low|1|5|
+|Search|Component interface design|Low|4|3|김해수|
+||Autocomplete search query|High|4|3|곽태원|
+||Search item by tag/outfit by item|Very High|3|3|곽태원|
 |Outfit detail|Load information from database|Mid|1|4|
 ||Component interface design|Low|4|4|
 |Outfit edit|Edit mode interface (same with tagging interface)|Low|1|4|
