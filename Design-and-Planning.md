@@ -22,6 +22,27 @@ Rev 0.1 2019-10-19 - Working Version
 
 #### Actions
 
+| Action | Fuction |
+|-------|-----|
+| login | send ID/Password, and receive reuslt |
+| logout | Logout current user |
+| sgnup | Send input user info, check valid, and receive result |
+| getClassificationData | Get classificated outfit data  from ML API |
+| getOutfits | Get all outfits user have |
+| getSpecificOutfit | Get specific outfit by outfit_id |
+| createOutfit | Create new outfit data with  image, containing items, etc |
+| deleteOutfit | Delete specific outfit |
+| editOutfit | Edit content that specific outfit has |
+| setOutfitSatisfaction | Set satisfaction data to specific outfits |
+| getOutfitByItem | Get all outfits that contains specific item |
+| getItemByTags | Get all items that contains specific tag combination |
+| editItem | Edit tags of specific item |
+| addNewItem | Add custom item info to outfit |
+| deleteItem | Delete all connection with tags that item has |
+| createTag | Create new tag of item |
+| editTag | Edit tag of item |
+| deleteTag | Delete tag that has no connection with any item |
+
 ### API
 
 | Model | API | GET | POST | PUT | DELETE|
