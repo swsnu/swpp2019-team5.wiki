@@ -121,8 +121,8 @@ Tag : 'name' is the specific descriptor for each tag. (white, black, stripes etc
 ||Outfit tagging interface|High|4|3|김해수|
 ||Upload item to database|Mid|2|3|주성연|
 ||Log satisfaction data|Low|2|3|주성연|
-|Calendar|Component interface design|Low|3|5|정소영|
-||Route to detail component|Low|1|5|정소영|
+|Calendar|Component interface design|Low|3|4|정소영|
+||Route to detail component|Low|1|4|정소영|
 |Search|Component interface design|Low|4|3|김해수|
 ||Autocomplete search query|High|4|3|곽태원, 정소영|
 ||Search item by tag/outfit by item|Very High|3|3,4|곽태원|
