@@ -36,7 +36,7 @@ Tag : 'name' is the specific descriptor for each tag. (white, black, stripes etc
 Urls for each view
 
 1. Browse - /api/browse
-2. OutfitDetail - /api/outfit/:id
+2. OutfitDetail - /api/outfitDetail/:id
 3. Calendar - /api/calendar
  
 #### Component List
