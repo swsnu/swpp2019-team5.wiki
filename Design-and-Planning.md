@@ -114,13 +114,13 @@ Urls for each view
 ### Implementation Plan
 |Page|Tasks|Priority|Time(days)|Sprint|Assignees|
 |--|--|--|--|--|--|
-|Log in|Log in user|Low|1|5|곽태원, 김해수|
+|Log in|Log in user|Low|1|3|곽태원, 김해수|
 ||Implement social login API|Low|2|5|곽태원|
-|Log out|Log out user|Low|1|5|곽태원, 김해수|
+|Log out|Log out user|Low|1|3|곽태원, 김해수|
 |Sign in|Create new user|Low|1|5|곽태원, 김해수|
 |Browse|Load outfits from database|Mid|1|3|주성연|
 ||Route to other components|Low|1|3|주성연|
-|Upload|Photo upload from filesystem|Mid|1|3|정소영|
+|Upload|Photo upload from filesystem|High|1|3|정소영|
 ||Make API call for component classification|High|2|3|정소영|
 ||Map DeepFashion classes to our classification system|Mid|1|3|정소영|
 ||Outfit tagging interface|High|4|3|김해수|
