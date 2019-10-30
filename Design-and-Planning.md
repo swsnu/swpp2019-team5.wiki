@@ -35,9 +35,11 @@ Tag : 'name' is the specific descriptor for each tag. (white, black, stripes etc
 ![view](https://user-images.githubusercontent.com/33143827/67139988-fd46d180-f290-11e9-85d6-81ee6da8331f.png)
 Urls for each view
 
-1. Browse - /api/browse
-2. OutfitDetail - /api/outfitDetail/:id
-3. Calendar - /api/calendar
+1. Browse - /browse
+2. OutfitDetail - /outfitDetail/:id
+3. Calendar - /calendar
+4. Login - /login
+5. Signup - /signup
  
 #### Component List
 
@@ -95,9 +97,9 @@ Urls for each view
 
 | Model | API | GET | POST | PUT | DELETE|
 |-------|-----|-----|------|-----|------|
-|**User**|/login|X|Log in user|X|X|
-||/logout|X|Log out user|X|X|
-||/signup|X|Create new user|X|X|
+|**User**|user/login|X|Log in user|X|X|
+||user/logout|Log out user|X|X|X|
+||user/|X|Create new user|X|X|
 |**Outfit**|/outfit|Load all outfits of the current user|Create new outfit|X|X|
 ||/outfit/:outfit_id|Get detail of selected outfit|X|Edit selected outfit information|Delete selected outfit|
 ||/outfit/:outfit_id/item|Get item list of selected outfit|Create new item for selected outfit|X|X|
@@ -123,7 +125,7 @@ Urls for each view
 |Upload|Photo upload from filesystem|High|1|3|정소영|
 ||Make API call for component classification|High|2|3|정소영|
 ||Map DeepFashion classes to our classification system|Mid|1|3|정소영|
-||Outfit tagging interface|High|4|3|김해수|
+||Outfit tagging interface|High|4|3|주성연|
 ||Upload item to database|Mid|2|3|주성연|
 ||Log satisfaction data|Low|2|3|주성연|
 |Calendar|Component interface design|Low|3|4|정소영|
