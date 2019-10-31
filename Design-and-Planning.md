@@ -131,7 +131,7 @@ Urls for each view
 |Calendar|Component interface design|Low|3|4|정소영|
 ||Route to detail component|Low|1|4|정소영|
 |Search|Component interface design|Low|4|3|김해수|
-||Autocomplete search query|High|4|3|곽태원, 정소영|
+||Autocomplete search query|High|4|4|곽태원, 정소영|
 ||Search item by tag/outfit by item|Very High|3|3,4|곽태원|
 |Outfit detail|Load information from database|Mid|1|4|주성연|
 ||Component interface design|Low|4|4|주성연|
