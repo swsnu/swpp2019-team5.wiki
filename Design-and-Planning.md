@@ -7,7 +7,7 @@ Rev 1.0 2019-10-19 - Initial submission
 ![System Architecture](https://user-images.githubusercontent.com/13305988/67137666-d928c780-f273-11e9-968c-d350f7f33acd.png)
 
 ### Description on how data request and response flows around ML API
-![Uploading Screen Shot 2019-11-02 at 5.57.25 PM.png…]()
+<img width="755" alt="Screen Shot 2019-11-02 at 5 57 25 PM" src="https://user-images.githubusercontent.com/44546247/68068672-8a624e00-fd9a-11e9-9598-f6f5500ba7df.png">
 
 ## Design Details
 
