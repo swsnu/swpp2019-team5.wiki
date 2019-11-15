@@ -71,6 +71,9 @@ Urls for each view
 * TagReducer
   + tags: all tags in database
   + selectedTag
+* WeatherReducer
+  + todayWeather
+  + selectedDayWeather 
 
 #### Actions
 
@@ -94,6 +97,8 @@ Urls for each view
 ||createTag(tag) | Create new tag of item |
 |Tag|editTag(tagId) | Edit tag of item |
 || deleteTag() | Delete tag that has no connection with any item |
+|Weather|getWeather()| Get Weather information of that day|
+||getSpecificWeather(timeStamp)| Get Weather information of day specified by timestamp|
 
 ### API
 
@@ -112,6 +117,8 @@ Urls for each view
 ||/item/:item_id/:tag_id|X|X|Edit selected tag in relation to the selected item|Delete selected tag from selected item|
 |**Tag**|/tag/:tag_id|Get detail of selected tag|X|Edit selected tag|Delete selected tag|
 ||/tag/:tag_id/item|Get items that contain the selected tag|X|X|X|
+|**Weather**|/weather|Get weather info of current day|X|X|X|
+||/weather/:timeStamp|Get weather info of selected day|X|X|X|
 
 ## Planning
 
@@ -124,6 +131,8 @@ Urls for each view
 |Sign in|Create new user|Low|1|5|곽태원, 김해수|
 |Browse|Load outfits from database|Mid|1|3|주성연|
 ||Route to other components|Low|1|3|주성연|
+|Recommendation|Get weather info from API|Mid|1|4|김해수|
+||Get outfits that match weather profile|Mid|2|4|김해수| 
 |Upload|Photo upload from filesystem|High|1|3|정소영|
 ||Make API call for component classification|High|2|3|정소영|
 ||Map DeepFashion classes to our classification system|Mid|1|3|정소영|
