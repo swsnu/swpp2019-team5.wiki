@@ -140,7 +140,7 @@ Urls for each view
 ||Upload item to database|Mid|2|3|주성연|X|
 ||Log satisfaction data|Low|2|3|주성연|X|
 |Calendar|Component interface design|Low|3|4|정소영|O|
-||Route to detail component|Low|1|4|정소영||
+||Route to detail component|Low|1|4|정소영|X|
 |Search|Component interface design|Low|4|3|김해수|O|
 ||Autocomplete search query|High|4|4|곽태원, 정소영|X|
 ||Search item by tag/outfit by item|Very High|3|3,4|곽태원|X|
