@@ -106,7 +106,7 @@ Urls for each view
 |-------|-----|-----|------|-----|------|
 |**User**|user/login|X|Log in user|X|X|
 ||user/logout|Log out user|X|X|X|
-||user/|X|Create new user|X|X|
+||user/|Get Logged-in state|Create new user|X|X|
 |**Outfit**|/outfit|Load all outfits of the current user|Create new outfit|X|X|
 ||/outfit/:outfit_id|Get detail of selected outfit|X|Edit selected outfit information|Delete selected outfit|
 ||/outfit/:outfit_id/item|Get item list of selected outfit|Create new item for selected outfit|X|X|
