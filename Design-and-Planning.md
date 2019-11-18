@@ -1,6 +1,7 @@
 ## Document Revision History
 
 Rev 1.1 2019-11-15 - Update API specification
+
 Rev 1.0 2019-10-19 - Initial submission
 
 ## System Architecture
