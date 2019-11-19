@@ -128,20 +128,20 @@ Urls for each view
 |Page|Tasks|Priority|Time(days)|Sprint|Assignees|Finished|
 |--|--|--|--|--|--|--|
 |Log in|Log in user|Low|1|3|곽태원, 김해수|O|
-||Implement social login API|Low|2|5|곽태원|X
+||Implement social login API|Low|2|5|곽태원|X|
 |Log out|Log out user|Low|1|3|곽태원, 김해수|O|
 |Sign in|Create new user|Low|1|5|곽태원, 김해수|O|
 |Browse|Load outfits from database|Mid|1|3|주성연|O|
-||Route to other components|Low|1|3|주성연|o|
+||Route to other components|Low|1|3|주성연|O|
 |Recommendation|Get weather info from API|Mid|1|4|김해수|O|
-||Get outfits that match weather profile|Mid|2|4|김해수|X|
+||Get outfits that match weather profile|Mid|2|4|김해수|O|
 |Upload|Photo upload from filesystem|High|1|3|정소영|O|
-||Make API call for component classification|High|2|3|정소영|X|
+||Make API call for component classification|High|2|3|정소영|O|
 ||Map DeepFashion classes to our classification system|Mid|1|3|정소영|X|
 ||Outfit tagging interface|High|4|3|주성연|O|
 ||Upload item to database|Mid|2|3|주성연|O|
 ||Log satisfaction data|Low|2|3|주성연|O|
-|Calendar|Component interface design|Low|3|4|정소영|O|
+|Calendar|Component interface design|Low|3|4|정소영|X|
 ||Route to detail component|Low|1|4|정소영|X|
 |Search|Component interface design|Low|4|3|김해수|O|
 ||Autocomplete search query|High|4|4|곽태원, 정소영|X|
