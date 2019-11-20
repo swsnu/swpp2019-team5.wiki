@@ -1,5 +1,7 @@
 ## Document Revision History
 
+Rev 1.2 2019-11-20 - Change Edit and Search functionalities
+
 Rev 1.1 2019-11-15 - Update API specification
 
 Rev 1.0 2019-10-19 - Initial submission
@@ -127,9 +129,9 @@ Urls for each view
 ### Implementation Plan
 |Page|Tasks|Priority|Time(days)|Sprint|Assignees|Finished|
 |--|--|--|--|--|--|--|
-|Log in|Log in user|Low|1|3|곽태원, 김해수|O|
-||Implement social login API|Low|2|5|곽태원|X|
-|Log out|Log out user|Low|1|3|곽태원, 김해수|O|
+|Log in|Log in user|Low|1|3|김해수|O|
+||Implement social login API|Low|2|5|김해수|X|
+|Log out|Log out user|Low|1|3|김해수|O|
 |Sign in|Create new user|Low|1|5|곽태원, 김해수|O|
 |Browse|Load outfits from database|Mid|1|3|주성연|O|
 ||Route to other components|Low|1|3|주성연|O|
@@ -143,14 +145,14 @@ Urls for each view
 ||Log satisfaction data|Low|2|3|주성연|O|
 |Calendar|Component interface design|Low|3|4|정소영|X|
 ||Route to detail component|Low|1|4|정소영|X|
-|Search|Component interface design|Low|4|3|김해수|O|
+|Search|Component interface design|Low|4|3,5|김해수|O|
 ||Autocomplete search query|High|4|4|곽태원, 정소영|X|
-||Search item by tag/outfit by item|Very High|3|3,4|곽태원|X|
+||Search item by tag/outfit by item|Very High|3|5|곽태원|X|
+||Filter Search results by weather values|Very High|3|5|곽태원|X|
 |Outfit detail|Load information from database|Mid|1|4|주성연|O|
 ||Component interface design|Low|4|4|주성연|O|
-|Outfit edit|Edit mode interface (same with tagging interface)|Low|1|4|김해수|O|
-||Edit item/tag for all outfits|Mid|3|4|김해수, 곽태원|X|
-||Edit item/tag only for current outfit|Mid|3|4|김해수, 곽태원|X|
+|Outfit edit|Edit mode interface (same with tagging interface)|Low|1|5|주성연|O|
+||Edit item/tag only for current outfit|Mid|3|5|주성연|X|
 
 ### Testing Plan
 #### Unit Testing
