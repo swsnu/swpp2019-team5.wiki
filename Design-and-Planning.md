@@ -1,5 +1,7 @@
 ## Document Revision History
 
+Rev 1.3 2019-11-24 - Add action and reducer for posting outfit image
+
 Rev 1.2 2019-11-20 - Change Edit and Search functionalities
 
 Rev 1.1 2019-11-15 - Update API specification
@@ -78,10 +80,13 @@ Urls for each view
 * WeatherReducer
   + todayWeather
   + selectedDayWeather 
+* ImageReducer
+  + imageUrl
+  + items: result of ML API run on outfit image
 
 #### Actions
 
-|Reducer| Action | Fuction |
+|Reducer| Action | Function |
 |-------|-----|-----|
 |Login| login(id, password) | send ID/Password, and receive reuslt |
 ||logout() | Logout current user |
@@ -103,6 +108,8 @@ Urls for each view
 || deleteTag() | Delete tag that has no connection with any item |
 |Weather|getWeather()| Get Weather information of that day|
 ||getSpecificWeather(timeStamp)| Get Weather information of day specified by timestamp|
+|Image|postImage(image)| Send outfit image to backend|
+
 
 ### API
 
@@ -123,6 +130,8 @@ Urls for each view
 ||/tag/:tag_id/item|Get items that contain the selected tag|X|X|X|
 |**Weather**|/weather|Get weather info of current day|X|X|X|
 ||/weather/:timeStamp|Get weather info of selected day|X|X|X|
+|**Image**|/image|X|Send outfit image to backend and run ML|X|X|
+
 
 ## Planning
 
