@@ -158,12 +158,12 @@ Urls for each view
 ||Route to detail component|Low|1|4|정소영|X|
 |Search|Component interface design|Low|4|3,5|김해수|O|
 ||Autocomplete search query|High|4|4|곽태원, 정소영|X|
-||Search item by tag/outfit by item|Very High|3|5|곽태원|X|
+||Search item by tag/outfit by item|Very High|3|5|곽태원|O|
 ||Filter Search results by weather and satisfaction values|Very High|3|5|김해수, 곽태원|X|
 |Outfit detail|Load information from database|Mid|1|4|주성연|O|
 ||Component interface design|Low|4|4|주성연|O|
 |Outfit edit|Edit mode interface (same with tagging interface)|Low|1|5|주성연|O|
-||Edit item/tag only for current outfit|Mid|3|5|주성연|X|
+||Edit item/tag only for current outfit|Mid|3|5|주성연|O|
 
 ### Testing Plan
 #### Unit Testing
