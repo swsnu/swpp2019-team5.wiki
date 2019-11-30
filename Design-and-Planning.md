@@ -150,11 +150,11 @@ Urls for each view
 ||Get outfits that match weather profile|Mid|2|4|김해수|O|
 |Upload|Photo upload from filesystem|High|1|3|정소영|O|
 ||Make API call for component classification|High|2|3|정소영|O|
-||Map DeepFashion classes to our classification system|Mid|1|3|정소영|X|
+||Map DeepFashion classes to our classification system|Mid|1|3|정소영|O|
 ||Outfit tagging interface|High|4|3|주성연|O|
 ||Upload item to database|Mid|2|3|주성연|O|
 ||Log satisfaction data|Low|2|3|주성연|O|
-|Calendar|Component interface design|Low|3|4|정소영|X|
+|Calendar|Component interface design|Low|3|4|정소영|O|
 ||Route to detail component|Low|1|4|정소영|X|
 |Search|Component interface design|Low|4|3,5|김해수|O|
 ||Autocomplete search query|High|4|4|곽태원, 정소영|X|
