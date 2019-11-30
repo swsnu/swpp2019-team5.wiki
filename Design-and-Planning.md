@@ -1,12 +1,9 @@
 ## Document Revision History
-
-Rev 1.3 2019-11-24 - Add action and reducer for posting outfit image
-
-Rev 1.2 2019-11-20 - Change Edit and Search functionalities
-
-Rev 1.1 2019-11-15 - Update API specification
-
-Rev 1.0 2019-10-19 - Initial submission
+* Rev 1.3.1 2019-11-30 - Remove Social login feature
+* Rev 1.3 2019-11-24 - Add action and reducer for posting outfit image
+* Rev 1.2 2019-11-20 - Change Edit and Search functionalities
+* Rev 1.1 2019-11-15 - Update API specification
+* Rev 1.0 2019-10-19 - Initial submission
 
 ## System Architecture
 
@@ -139,9 +136,9 @@ Urls for each view
 |Page|Tasks|Priority|Time(days)|Sprint|Assignees|Finished|
 |--|--|--|--|--|--|--|
 |Log in|Log in user|Low|1|3|김해수|O|
-||Implement social login API|Low|2|5|김해수|X|
 |Log out|Log out user|Low|1|3|김해수|O|
-|Sign in|Create new user|Low|1|5|곽태원, 김해수|O|
+|Sign in|Create new user|Low|1|5|김해수|O|
+||Redirection login on error|Low|1|5|김해수|O|
 |Browse|Load outfits from database|Mid|1|3|주성연|O|
 ||Route to other components|Low|1|3|주성연|O|
 |Recommendation|Get weather info from API|Mid|1|4|김해수|O|
