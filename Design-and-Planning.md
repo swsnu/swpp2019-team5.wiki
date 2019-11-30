@@ -1,4 +1,5 @@
 ## Document Revision History
+* Rev 1.3.2 2019-11-30 - Update component urls
 * Rev 1.3.1 2019-11-30 - Remove Social login feature
 * Rev 1.3 2019-11-24 - Add action and reducer for posting outfit image
 * Rev 1.2 2019-11-20 - Change Edit and Search functionalities
@@ -40,11 +41,13 @@ Tag : 'name' is the specific descriptor for each tag. (white, black, stripes etc
 ![view](https://user-images.githubusercontent.com/33143827/67139988-fd46d180-f290-11e9-85d6-81ee6da8331f.png)
 Urls for each view
 
-1. Browse - /browse
+1. Browse - /browse, /main(when logged in, default redirection)
 2. OutfitDetail - /outfitDetail/:id
 3. Calendar - /calendar
 4. Login - /login
 5. Signup - /signup
+6. LandingPage - /main (when not logged in, default redirection)
+7. CreateOutfit - /createOutfit
  
 #### Component List
 
@@ -60,7 +63,8 @@ Urls for each view
 
 * LoginReducer
   + isLoggedIn
-  + userId
+  + loginErr
+  + signupErr
 * OutfitReducer
   + outfits: Array of all outfits in database
   + selectedOutfit
@@ -85,10 +89,11 @@ Urls for each view
 
 |Reducer| Action | Function |
 |-------|-----|-----|
-|Login| login(id, password) | send ID/Password, and receive reuslt |
-||logout() | Logout current user |
-||signup(userData) | Send input user info, check valid, and receive result |
-|Outfit|getClassificationData(outfitImage) | Get classificated outfit data from ML API |
+|Login| logIn() | send ID/Password, and receive result |
+||logOut() | Logout current user |
+||signUp() | Send input user info, check valid, and receive result |
+||resetErr() |Initialize error states for login and signup |
+|Outfit|getClassificationData(outfitImage) | Get classified outfit data from ML API |
 ||getOutfits() | Get all outfits user have |
 ||getSpecificOutfit(outfitId) | Get specific outfit by outfit_id |
 ||createOutfit(image, classifiedData) | Create new outfit data with  image, containing items, etc |
